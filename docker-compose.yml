@@ -1,0 +1,51 @@
+# ========================================
+# JSON 转 Excel 转换器 - Docker Compose
+# 使用: docker-compose up --build -d
+# ========================================
+
+version: '3.8'
+
+services:
+  # JSON 转 Excel 转换器 - 后端服务
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: json-to-excel-backend
+    
+    # 挂载数据卷
+    volumes:
+      # 输入数据目录 - 将本地 txt 文件放入此目录
+      - ./backend/data:/app/data:ro
+      # 输出目录 - 生成的 Excel 文件将保存在此
+      - ./backend/output:/app/output
+      # 配置文件（可选覆盖）
+      - ./backend/config.xml:/app/config.xml:ro
+    
+    # 环境变量
+    environment:
+      - TZ=Asia/Shanghai
+      - DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=false
+    
+    # 工作目录
+    working_dir: /app
+    
+    # 端口映射（控制台应用保留 8000 端口以备扩展）
+    ports:
+      - "8000:8000"
+    
+    # 重启策略
+    restart: "no"
+    
+    # 资源限制
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 128M
+
+# 网络配置
+networks:
+  default:
+    name: json-excel-network

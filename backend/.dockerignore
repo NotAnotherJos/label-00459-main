@@ -1,0 +1,51 @@
+# ========================================
+# Docker 构建忽略文件
+# 防止不必要的文件被复制到镜像中
+# ========================================
+
+# .NET 编译输出
+bin/
+obj/
+publish/
+out/
+
+# IDE 和编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Docker 相关
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# 脚本文件（运行时不需要）
+*.bat
+*.sh
+*.ps1
+
+# 文档
+*.md
+LICENSE
+
+# 测试数据（使用挂载卷代替）
+data/
+output/
+
+# 临时文件
+*.log
+*.tmp
+*.temp
+*~
+
+# 系统文件
+Thumbs.db
+.DS_Store

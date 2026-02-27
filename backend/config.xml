@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+    <!-- 
+        JSON 转 Excel 转换器配置文件
+        
+        DataPath: 存放 txt 文件的目录路径（txt 文件中包含 JSON 数据）
+        OutputPath: 生成的 Excel 文件路径
+        
+        Docker 运行时使用挂载路径:
+        - 数据目录: /app/data
+        - 输出目录: /app/output
+    -->
+    
+    <!-- 数据文件目录路径 -->
+    <DataPath>./data</DataPath>
+    
+    <!-- 输出 Excel 文件路径 -->
+    <OutputPath>./output/result.xlsx</OutputPath>
+</Configuration>

@@ -1,0 +1,20 @@
+[
+    {
+        "Code": "DX-B-001",
+        "Name": "增强型剁型B-1",
+        "ProMaterCode": "PM-B-001",
+        "ProCode": "PC-B-001",
+        "BomCode": "BOM-B-001",
+        "BomName": "增强型材料A",
+        "IsStop": false
+    },
+    {
+        "Code": "DX-B-002",
+        "Name": "增强型剁型B-2",
+        "ProMaterCode": "PM-B-002",
+        "ProCode": "PC-B-002",
+        "BomCode": "BOM-B-002",
+        "BomName": "增强型材料B",
+        "IsStop": false
+    }
+]

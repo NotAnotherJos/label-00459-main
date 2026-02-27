@@ -1,0 +1,29 @@
+[
+    {
+        "Code": "DX001",
+        "Name": "标准剁型A-1",
+        "ProMaterCode": "PM-2024-001",
+        "ProCode": "PC-A-001",
+        "BomCode": "BOM-001",
+        "BomName": "高强度帘线材料",
+        "IsStop": false
+    },
+    {
+        "Code": "DX002",
+        "Name": "标准剁型A-2",
+        "ProMaterCode": "PM-2024-002",
+        "ProCode": "PC-A-002",
+        "BomCode": "BOM-002",
+        "BomName": "普通帘线材料",
+        "IsStop": false
+    },
+    {
+        "Code": "DX003",
+        "Name": "标准剁型A-3",
+        "ProMaterCode": "PM-2024-003",
+        "ProCode": "PC-A-003",
+        "BomCode": "BOM-003",
+        "BomName": "特种帘线材料",
+        "IsStop": true
+    }
+]

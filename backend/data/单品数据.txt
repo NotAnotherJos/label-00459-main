@@ -1,0 +1,9 @@
+{
+    "Code": "SINGLE-001",
+    "Name": "单品剁型测试",
+    "ProMaterCode": "PM-SINGLE-001",
+    "ProCode": "PC-SINGLE-001",
+    "BomCode": "BOM-SINGLE-001",
+    "BomName": "单品测试材料",
+    "IsStop": false
+}

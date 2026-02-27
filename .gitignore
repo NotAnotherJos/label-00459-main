@@ -1,0 +1,104 @@
+# ========================================
+# .NET / C# 项目忽略规则
+# ========================================
+
+# 编译输出
+bin/
+obj/
+publish/
+
+# NuGet 包
+*.nupkg
+.nuget/
+packages/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# 构建结果
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# 测试结果
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# JetBrains Rider
+*.sln.iml
+
+# ========================================
+# 项目特定忽略
+# ========================================
+
+# 输出的 Excel 文件
+output/
+*.xlsx
+
+# 示例数据目录（可选择是否忽略）
+# data/
+
+# 环境变量文件
+.env
+.env.*
+
+# ========================================
+# Docker
+# ========================================
+# 不忽略 Dockerfile 和 docker-compose.yml
+
+# ========================================
+# 操作系统生成文件
+# ========================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.fuse_hidden*
+.Trash-*
